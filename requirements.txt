@@ -1,0 +1,11 @@
+torch
+monai
+nibabel
+matplotlib
+fastapi
+uvicorn
+python-multipart
+streamlit
+numpy
+scikit-image
+tqdm
